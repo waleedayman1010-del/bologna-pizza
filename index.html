@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bologna | Pizza Restaurant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+    <div class="logo">
+        Bologna
+    </div>
+
+    <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+    <div class="cart">
+        🛒 <span id="cartCount">0</span>
+    </div>
+
+</header>
+<section class="hero" id="home">
+
+    <div class="hero-text">
+
+        <p class="welcome">WELCOME TO BOLOGNA</p>
+
+        <h1>Authentic Italian Pizza</h1>
+
+        <p class="description">
+            Fresh ingredients, delicious flavors,
+            and pizza made with love.
+        </p>
+
+        <a href="#menu" class="hero-button">Order Now</a>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="images/pizza.jpg" alt="Bologna Pizza">
+
+    </div>
+
+</section>
+<section class="menu" id="menu">
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="pizzaSearch"
+            placeholder="Search for a pizza..."
+        >
+    </div>
+
+    <div class="menu-title">
+        <p>OUR MENU</p>
+        <h2>Choose Your Favorite Pizza</h2>
+    </div>
+   
+
+    <div class="menu-items">
+
+    <p id="noPizzaFound">😕 No pizza found</p>
+
+    <div class="pizza-card">
+
+    <span class="popular">POPULAR</span>
+
+    <img src="images/margherita.jpg" alt="Margherita Pizza">
+
+        <h3>Margherita</h3>
+
+<select class="pizza-size">
+    <option value="Small">Small</option>
+    <option value="Medium" selected>Medium</option>
+    <option value="Large">Large</option>
+</select>
+
+<select class="pizza-quantity">
+    <option value="1">1 Pizza</option>
+    <option value="2">2 Pizzas</option>
+    <option value="3">3 Pizzas</option>
+    <option value="4">4 Pizzas</option>
+    <option value="5">5 Pizzas</option>
+</select>
+
+<p>Tomato sauce, mozzarella and fresh basil</p>
+
+        <span id="margheritaPrice">120 EGP</span>
+
+        <a href="#" class="pizza-order" id="margheritaOrder">
+    Order Now
+</a>
+
+    </div>
+
+
+    <div class="pizza-card">
+
+        <img src="images/pepperoni.jpg" alt="Pepperoni Pizza">
+
+<h3>Pepperoni</h3>
+
+<select class="pizza-size" id="pepperoniSize">
+    <option value="Small">Small</option>
+    <option value="Medium" selected>Medium</option>
+    <option value="Large">Large</option>
+</select>
+
+<select class="pizza-quantity" id="pepperoniQuantity">
+    <option value="1">1 Pizza</option>
+    <option value="2">2 Pizzas</option>
+    <option value="3">3 Pizzas</option>
+    <option value="4">4 Pizzas</option>
+    <option value="5">5 Pizzas</option>
+</select>
+        <p>Tomato sauce, mozzarella and spicy pepperoni</p>
+
+        <span id="pepperoniPrice">150 EGP</span>
+
+        <a href="#" class="pizza-order" id="pepperoniOrder">
+    Order Now
+</a>
+
+    </div>
+
+
+    <div class="pizza-card">
+
+        <img src="images/chicken.jpg" alt="Chicken Pizza">
+
+        <h3>Chicken Pizza</h3>
+
+<select class="pizza-size" id="chickenSize">
+    <option value="Small">Small</option>
+    <option value="Medium" selected>Medium</option>
+    <option value="Large">Large</option>
+</select>
+
+<select class="pizza-quantity" id="chickenQuantity">
+    <option value="1">1 Pizza</option>
+    <option value="2">2 Pizzas</option>
+    <option value="3">3 Pizzas</option>
+    <option value="4">4 Pizzas</option>
+    <option value="5">5 Pizzas</option>
+</select>
+        <p>Chicken, mozzarella, peppers and special sauce</p>
+
+        <span id="chickenPrice">160 EGP</span>
+
+        <a href="#" class="pizza-order" id="chickenOrder">
+    Order Now
+</a>
+
+    </div>
+    <div class="pizza-card">
+
+    <img src="images/vegetarian.jpg" alt="Vegetarian Pizza">
+
+    <h3>Vegetarian</h3>
+
+<select class="pizza-size" id="vegetarianSize">
+    <option value="Small">Small</option>
+    <option value="Medium" selected>Medium</option>
+    <option value="Large">Large</option>
+</select>
+
+<select class="pizza-quantity" id="vegetarianQuantity">
+    <option value="1">1 Pizza</option>
+    <option value="2">2 Pizzas</option>
+    <option value="3">3 Pizzas</option>
+    <option value="4">4 Pizzas</option>
+    <option value="5">5 Pizzas</option>
+</select>
+    <p>Fresh vegetables, mozzarella and tomato sauce</p>
+
+    <span id="vegetarianPrice">140 EGP</span>
+
+    <a href="#" class="pizza-order" id="vegetarianOrder">
+    Order Now
+</a>
+
+</div>
+
+
+<div class="pizza-card">
+
+    <img src="images/seafood.jpg" alt="Seafood Pizza">
+
+    <h3>seafood</h3>
+
+<select class="pizza-size" id="seafoodSize">
+    <option value="Small">Small</option>
+    <option value="Medium" selected>Medium</option>
+    <option value="Large">Large</option>
+</select>
+
+<select class="pizza-quantity" id="seafoodQuantity">
+    <option value="1">1 Pizza</option>
+    <option value="2">2 Pizzas</option>
+    <option value="3">3 Pizzas</option>
+    <option value="4">4 Pizzas</option>
+    <option value="5">5 Pizzas</option>
+</select>
+    <p>Fresh seafood, mozzarella and special sauce</p>
+
+    <span id="seafoodPrice">180 EGP</span>
+
+    <a href="#" class="pizza-order" id="seafoodOrder">
+    Order Now
+</a>
+
+</div>
+
+
+<div class="pizza-card">
+
+    <img src="images/beef.jpg" alt="Beef Pizza">
+
+    <h3>Beef Pizza</h3>
+
+<select class="pizza-size" id="beefSize">
+    <option value="Small">Small</option>
+    <option value="Medium" selected>Medium</option>
+    <option value="Large">Large</option>
+</select>
+
+<select class="pizza-quantity" id="beefQuantity">
+    <option value="1">1 Pizza</option>
+    <option value="2">2 Pizzas</option>
+    <option value="3">3 Pizzas</option>
+    <option value="4">4 Pizzas</option>
+    <option value="5">5 Pizzas</option>
+</select>
+    <p>Seasoned beef, mozzarella and special sauce</p>
+
+    <span id="beefPrice">170 EGP</span>
+
+    <a href="#" class="pizza-order" id="beefOrder">
+    Order Now
+</a>
+
+</div>
+
+
+<div class="pizza-card">
+
+    <img src="images/four cheese.jpg" alt="Four Cheese Pizza">
+
+    <h3>Four Cheese</h3>
+
+<select class="pizza-size" id="fourCheeseSize">
+    <option value="Small">Small</option>
+    <option value="Medium" selected>Medium</option>
+    <option value="Large">Large</option>
+</select>
+
+<select class="pizza-quantity" id="fourCheeseQuantity">
+    <option value="1">1 Pizza</option>
+    <option value="2">2 Pizzas</option>
+    <option value="3">3 Pizzas</option>
+    <option value="4">4 Pizzas</option>
+    <option value="5">5 Pizzas</option>
+</select>
+    <p>Four delicious cheeses with creamy sauce</p>
+
+    <span id="fourCheesePrice">170 EGP</span>
+
+    <a href="#" class="pizza-order" id="fourCheeseOrder">
+    Order Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+</section>
+<section class="about" id="about">
+
+    <div class="about-image">
+        <img src="images/pizza.jpg" alt="Bologna Pizza">
+    </div>
+
+    <div class="about-text">
+
+        <p>ABOUT BOLOGNA</p>
+
+        <h2>Made With Passion</h2>
+
+        <p>
+            At Bologna, we believe that great pizza starts
+            with fresh ingredients, traditional Italian recipes,
+            and a lot of passion.
+        </p>
+
+        <p>
+            Every pizza is prepared with care to give you
+            an authentic Italian taste in every bite.
+        </p>
+
+        <button>Learn More</button>
+
+    </div>
+
+</section>
+<section class="contact" id="contact">
+
+    <div class="contact-text">
+
+        <p>GET IN TOUCH</p>
+
+        <h2>Contact Bologna</h2>
+
+        <p>
+            Have a question or want to order your favorite pizza?
+            Contact us and we will be happy to help you.
+        </p>
+
+        <div class="contact-info">
+
+    <p>📍 Mansoura, Egypt</p>
+    <p>📞 01000000000</p>
+    <p>📧 info@bologna.com</p>
+
+</div>
+
+    </div>
+
+</section>
+<footer>
+
+    <div class="footer-logo">
+        Bologna
+    </div>
+
+    <p>
+        Authentic Italian Pizza made with passion.
+    </p>
+
+    <p class="copyright">
+        © 2026 Bologna. All Rights Reserved.
+    </p>
+
+</footer>
+
+<div class="cart-modal" id="cartModal">
+
+    <div class="cart-box">
+
+        <button class="close-cart" id="closeCart">×</button>
+
+        <h2>Your Cart</h2>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+    Total: <span id="cartTotal">0 EGP</span>
+</div>
+
+<button class="clear-cart" id="clearCart">
+    Clear Cart
+</button>
+
+<button class="checkout-button" id="checkoutButton">
+    Order on WhatsApp
+</button>
+
+        <button class="checkout-button" id="checkoutButton">
+            Order on WhatsApp
+        </button>
+
+    </div>
+
+<div class="customer-modal" id="customerModal">
+
+    <div class="customer-box">
+
+        <button class="close-customer" id="closeCustomer">×</button>
+
+        <h2>Customer Information</h2>
+
+<div class="customer-summary">
+
+    <h3>Order Summary</h3>
+
+    <div id="customerOrderSummary"></div>
+
+    <div class="customer-total">
+        Total: <span id="customerTotal">0 EGP</span>
+    </div>
+
+</div>
+
+<input
+    type="text"
+    id="customerName"
+    placeholder="Your Name"
+>
+
+        <input
+            type="text"
+            id="customerName"
+            placeholder="Your Name"
+        >
+
+        <input
+            type="tel"
+            id="customerPhone"
+            placeholder="Phone Number"
+        >
+
+        <textarea
+            id="customerAddress"
+            placeholder="Delivery Address"
+        ></textarea>
+
+        <button id="sendOrder">
+            Continue to WhatsApp
+        </button>
+
+    </div>
+
+</div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
